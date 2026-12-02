@@ -2,6 +2,7 @@
 
 
 int main(){
-  std::cout << "C++ Environment Setup" << std::endl;
+  int age = 24;
+  std::cout << age << std::endl;
   return 0;
 }
