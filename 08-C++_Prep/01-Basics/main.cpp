@@ -4,6 +4,7 @@
 using std::string;
 
 int main(){
+  // variables and fundemental data types
   /*
   int age = 25;
   const int myAge = 23;
@@ -12,6 +13,10 @@ int main(){
   string name = "ABBAS";
   std::cout << "Name: " << name << " Age: " << age << " Grade : " << grade << " ";
   */
+
+  // input and output (cin, cout)
+
+ /*
   string name;
   int age;
 
@@ -22,5 +27,5 @@ int main(){
   std::cin >> age;
 
   std::cout << "My Name is :" << name << " And my age is :" << age << std::endl;
-
+*/
 }
