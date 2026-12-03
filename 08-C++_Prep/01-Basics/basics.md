@@ -11,3 +11,5 @@
     - char for single characters (e.g., 'a', '1', '$')
     - bool for true/false values
     - std::string for text strings (e.g., "Hello, World!")
+  - std::cout for outputting text to the console
+  - std::cin for receiving input from the user
