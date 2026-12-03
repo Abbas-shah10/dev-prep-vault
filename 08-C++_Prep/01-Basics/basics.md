@@ -17,3 +17,4 @@
     - Arithmetic Operators: +, -, \*, /, %
     - Comparison Operators: ==, !=, <, >, <=, >=
     - Logical Operators: &&, ||, !
+    - Ternary Operator: a short if/else
