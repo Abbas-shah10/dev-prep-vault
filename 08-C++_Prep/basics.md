@@ -18,3 +18,4 @@
     - Comparison Operators: ==, !=, <, >, <=, >=
     - Logical Operators: &&, ||, !
     - Ternary Operator: a short if/else
+    - TypeCasting : changing the values from int to double and reverse using static_cast

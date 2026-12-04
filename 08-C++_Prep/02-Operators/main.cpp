@@ -1,5 +1,5 @@
 #include <iostream>
-
+#include <cstdint>
 int main(){
   // Arithmatic Operators like (+, -, *, %, /)
 /*
@@ -29,4 +29,9 @@ int main(){
   int age = 345;
   // std::cout << static_cast<int>(age);
 
+  // auto, sizeof and fixed-width
+  auto x = 23;
+  std::cout << sizeof(x) << "\n";
+  int y = 3.14;
+  std::cout << y << "\n";
 }
