@@ -1,5 +1,5 @@
 #include <iostream>
-
+#include <cmath>
 
 int main(){
   // Print your name, age and city on three separate lines
@@ -51,4 +51,68 @@ int main(){
   // print as seconds
   std::cout << "Seconds in Seconds : " << sec;
 */
+// Swap two variables with and without a third temporary variable.
+  int a = 23;
+  int b = 12;
+  // int temp;
+
+  // temp = a;
+
+  // a = b;
+  // b = temp;
+
+  // std::cout<< a << "\n";
+  // std::cout<< b << "\n";
+
+  //? Read a 3-digit number and print the sum of its digits using / and %.
+/*
+  int num = 245;
+
+  int d3 = num % 10;
+  num = std::floor(num / 10);
+  
+  int d2 = num % 10;
+  num = std::floor(num / 10);
+
+  int d1 = num % 10;
+  num = std::floor(num / 10);
+
+  int sum = d1 + d2 + d3;
+
+  std::cout << "Sum of digits: " << sum << "\n";
+*/
+
+// Write a simple calculator: read two numbers and an operator (+ - * /) and print the result; handle division by zero.
+
+  int number1;
+  int number2;
+  char op;
+  // read num1
+  std::cout<< "Enter number 1: " << "\n";
+  std::cin >> number1;
+  // read num2
+  std::cout<< "Enter number 1: " << "\n";
+  std::cin >> number2;
+
+  
+
+  // read operator
+  std::cout<< "Enter number 1: " << "\n";
+  std::cin >> op;
+  
+  if(op == '+'){
+    std::cout << number1 + number2 << "\n";
+  }else if(op == '-'){
+    std::cout << number1 - number2 << "\n";
+  }else if(op == '*'){
+    std::cout << number1 * number2 << "\n";
+  }else if(op == '/'){
+    if(number1 / number2 != 0){
+      std::cout<< number1 / number2 << "\n";
+    }
+  }else {
+        std::cout << "Error: Invalid operator!\n";
+  }
+
+
 }
