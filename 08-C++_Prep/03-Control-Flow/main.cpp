@@ -50,5 +50,15 @@ int main(){
 //  {
 //   std::cout<< num << " * " << i << " = " << num * i <<  "\n";
 //  }
+
+  // Sum all numbers from 1 to N. Then sum only the even ones
+
+  int sum;
+  for (int i = 0; i <= 10; i++)
+  {
+    sum += i;
+    std::cout << "Sum: " << " " << sum << "\n";
+  }
+  
  
 }
