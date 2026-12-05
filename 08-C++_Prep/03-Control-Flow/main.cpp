@@ -1,7 +1,9 @@
 #include <iostream>
 
 int main(){
-  int marks = 50;
+  /*int marks = 50;
+
+//? switch is one of many branches by camparing one value.
 
   switch (marks)
   {
@@ -19,4 +21,27 @@ int main(){
     std::cout << "Other"<< "\n";
     break;
   }
+  */
+
+ //? loops repeat code for the number of times
+//  for (int i = 0; i < 10; i++)
+//  {
+//   std::cout << i << "\n";
+//  }
+
+// Check whether a number is positive, negative or zero
+
+// int num;
+
+// std::cout << "Enter a number: "<< "\n";
+// std::cin >> num;
+
+// if(num < 0){
+//   std::cout << "Negative number" << "\n";
+// }else if(num > 0){
+//   std::cout << "Positive number" << "\n";
+// }else{
+//   std::cout << "Zero number" << "\n";
+// }
+ 
 }
