@@ -43,5 +43,12 @@ int main(){
 // }else{
 //   std::cout << "Zero number" << "\n";
 // }
+ // Print the multiplication table of any number up to 10.
+
+//  int num = 2;
+//  for (int i = 0; i <= 10; i++)
+//  {
+//   std::cout<< num << " * " << i << " = " << num * i <<  "\n";
+//  }
  
 }
